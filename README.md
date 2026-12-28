@@ -39,5 +39,4 @@ Currently, I focus on **AI Agents (Tool Calling & Autonomous Workflows)**, **Dee
 ### 📫 Connect with Me
 
 - **Location:** Hanoi, Vietnam 🇻🇳
-- **Education:** Information Technology — Hanoi Architectural University (2022 – 2027)
 - **Email:** [lejohn2801@gmail.com](mailto:lejohn2801@gmail.com)
